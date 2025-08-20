@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valmont Suisse — Swiss Haute Horlogerie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --gold:#D4AF37;--darkGold:#B8941F;--platinum:#E5E4E2;--charcoal:#1A1A1A;--deep:#0F1419;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:#0f1419;color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+    .luxury-gradient{background:linear-gradient(135deg,#0F1419 0%,#1A1A1A 50%,#2C2C2C 100%)}
+    .glass{backdrop-filter:blur(20px);background:rgba(255,255,255,.05)}
+    .border-gold{border:1px solid rgba(212,175,55,.3)}
+    .btn{display:inline-block;padding:14px 28px;font-weight:600;letter-spacing:.06em;border:1px solid rgba(212,175,55,.5);color:#0F1419;background:linear-gradient(135deg,var(--gold),var(--darkGold));cursor:pointer;transition:.25s;border-radius:4px}
+    .btn:hover{transform:translateY(-2px);filter:saturate(1.1)}
+    a{color:inherit;text-decoration:none}
+    /* nav */
+    nav{position:fixed;top:0;left:0;right:0;z-index:50}
+    nav .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .brand{font-family:"Playfair Display",serif;font-size:22px;font-weight:600;letter-spacing:.18em;color:var(--gold)}
+    .menu{display:flex;gap:24px;font-size:13px;letter-spacing:.12em}
+    .menu a{opacity:.8}
+    .menu a:hover{color:var(--gold);opacity:1}
+    /* hero */
+    .hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding-top:60px}
+    .hero h1{font-family:"Playfair Display",serif;font-weight:400;line-height:1.05;margin:0 0 16px}
+    .xl{font-size:64px}
+    .sub{color:rgba(229,228,226,.8);font-size:18px;margin:0 auto 28px;max-width:720px}
+    .divider{width:96px;height:2px;background:var(--gold);margin:0 auto 24px;border-radius:2px}
+    /* sections */
+    section{padding:64px 0}
+    .grid{display:grid;gap:28px}
+    @media(min-width:860px){.grid-2{grid-template-columns:1.1fr .9fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+    .card{padding:24px;border-radius:10px;transition:.25s}
+    .card:hover{background:rgba(255,255,255,.04)}
+    .k{display:flex;justify-content:space-between;border-bottom:1px solid rgba(212,175,55,.25);padding:10px 0;color:#ddd}
+    .k:last-child{border-bottom:0}
+    .h2{font-family:"Playfair Display",serif;font-size:36px;font-weight:400;color:var(--gold);margin:0 0 10px}
+    .h3{font-family:"Playfair Display",serif;font-size:24px;font-weight:400;color:var(--platinum);margin:0 0 14px}
+    .muted{color:rgba(255,255,255,.7)}
+    /* faux watch */
+    .watch{width:320px;height:320px;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+    .badge{position:absolute;right:-6px;top:-6px;border-radius:999px;padding:12px 16px}
+    .price{font-weight:700;color:var(--platinum);text-align:center}
+    /* footer */
+    footer{padding:56px 0 40px;margin-top:40px}
+    .ftgrid{display:grid;gap:24px}
+    @media(min-width:860px){.ftgrid{grid-template-columns:repeat(4,1fr)}}
+    .ft h4{color:var(--platinum);font-size:12px;letter-spacing:.18em;margin:0 0 12px}
+    .ft a,.ft div{font-size:13px;color:rgba(255,255,255,.7)}
+    .copyright{margin-top:28px;padding-top:16px;border-top:1px solid rgba(212,175,55,.25);text-align:center;color:rgba(255,255,255,.6);font-size:12px}
+    /* tiny flair */
+    .dot{position:absolute;border-radius:50%}
+    .dot.gold{background:var(--gold);opacity:.35}
+    .dot.plat{background:var(--platinum);opacity:.2}
+  </style>
+</head>
+<body class="luxury-gradient">
+  <!-- NAV -->
+  <nav>
+    <div class="wrap glass border-gold">
+      <div class="bar">
+        <div class="brand">VALMONT SUISSE</div>
+        <div class="menu">
+          <a href="#collections">COLLECTIONS</a>
+          <a href="#heritage">HERITAGE</a>
+          <a href="#craft">CRAFTSMANSHIP</a>
+          <a href="#contact">BOUTIQUES</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <span class="dot gold" style="width:18px;height:18px;left:8%;top:22%"></span>
+    <span class="dot plat" style="width:10px;height:10px;right:12%;top:38%"></span>
+    <div class="wrap" style="position:relative;z-index:2">
+      <h1 class="xl"><span style="color:var(--gold)">VALMONT</span> <span style="color:var(--platinum)">SUISSE</span></h1>
+      <p class="sub">Swiss Haute Horlogerie since 1755. Where traditional watchmaking meets contemporary precision.</p>
+      <div class="divider"></div>
+      <p class="sub" style="margin-bottom:32px">Crafted in Geneva. Worn by those who run the room.</p>
+      <a class="btn" href="#collections">DISCOVER COLLECTIONS</a>
+    </div>
+  </header>
+
+  <!-- FEATURED -->
+  <section>
+    <div class="wrap grid grid-2">
+      <div class="card border-gold glass">
+        <h2 class="h2">Heritage Collection</h2>
+        <h3 class="h3">Perpetual Calendar Moonphase</h3>
+        <p class="muted" style="margin-bottom:18px">
+          A masterpiece of horological complexity, hand-assembled in Geneva. The VM-2755 automatic calibre pairs moonphase with a true perpetual calendar.
+        </p>
+        <div class="k"><span>Movement</span><span>Calibre VM-2755 Automatic</span></div>
+        <div class="k"><span>Case</span><span>18K Rose Gold, 42mm</span></div>
+        <div class="k"><span>Power Reserve</span><span>72 Hours</span></div>
+        <div class="k"><span>Edition</span><span style="color:var(--gold)">88 Pieces Worldwide</span></div>
+        <div style="margin-top:18px">
+          <button class="btn" onclick="alert('Full technical dossier would open here.')">VIEW DETAILS</button>
+        </div>
+      </div>
+      <div class="card" style="position:relative">
+        <svg class="watch" viewBox="0 0 400 400" role="img" aria-label="Valmont Suisse timepiece">
+          <defs>
+            <radialGradient id="g" cx="50%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#B8941F"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="200" r="180" fill="url(#g)" stroke="#B8941F" stroke-width="2"/>
+          <circle cx="200" cy="200" r="160" fill="#0F1419" stroke="#D4AF37" stroke-width="1"/>
+          <circle cx="200" cy="200" r="140" fill="#1A1A1A" stroke="#D4AF37" stroke-width=".5"/>
+          <g stroke="#D4AF37" stroke-width="2" fill="#D4AF37">
+            <rect x="198" y="70" width="4" height="20"/>
+            <rect x="198" y="310" width="4" height="20"/>
+            <rect x="70" y="198" width="20" height="4"/>
+            <rect x="310" y="198" width="20" height="4"/>
+          </g>
+          <g fill="#E5E4E2">
+            <circle cx="200" cy="85" r="2"/><circle cx="200" cy="315" r="2"/>
+            <circle cx="85" cy="200" r="2"/><circle cx="315" cy="200" r="2"/>
+            <circle cx="139" cy="139" r="1.6"/><circle cx="261" cy="139" r="1.6"/>
+            <circle cx="139" cy="261" r="1.6"/><circle cx="261" cy="261" r="1.6"/>
+          </g>
+          <g stroke-linecap="round">
+            <line x1="200" y1="200" x2="200" y2="130" stroke="#D4AF37" stroke-width="3"/>
+            <line x1="200" y1="200" x2="250" y2="200" stroke="#D4AF37" stroke-width="2"/>
+            <line x1="200" y1="200" x2="180" y2="120" stroke="#E5E4E2" stroke-width="1"/>
+          </g>
+          <circle cx="200" cy="200" r="7" fill="#D4AF37" stroke="#B8941F" stroke-width="1"/>
+          <rect x="350" y="195" width="14" height="10" fill="#D4AF37" stroke="#B8941F" stroke-width="1"/>
+        </svg>
+        <div class="badge glass border-gold">
+          <div style="text-align:center">
+            <div style="color:var(--gold);font-family:'Playfair Display',serif;font-size:12px;">CHF</div>
+            <div class="price">285,000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="glass border-gold">
+    <div class="wrap">
+      <div style="text-align:center;margin-bottom:28px">
+        <h2 class="h2">Our Collections</h2>
+        <div class="divider"></div>
+        <p class="muted">Each collection is a chapter in our legacy of Swiss excellence.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card border-gold" onclick="selectCollection('Heritage')">
+          <h3 class="h3">Heritage</h3>
+          <div class="k"><span>Starting from</span><span style="color:var(--gold)">CHF 45,000</span></div>
+          <p class="muted">Classical complications. Timeless elegance.</p>
+        </div>
+        <div class="card border-gold" onclick="selectCollection('Contemporary')">
+          <h3 class="h3">Contemporary</h3>
+          <div class="k"><span>Starting from</span><span style="color:var(--gold)">CHF 28,000</span></div>
+          <p class="muted">Modern innovation, Swiss discipline.</p>
+        </div>
+        <div class="card border-gold" onclick="selectCollection('Haute Complication')">
+          <h3 class="h3">Haute Complication</h3>
+          <div class="k"><span>Starting from</span><span style="color:var(--gold)">CHF 180,000</span></div>
+          <p class="muted">Artistry at the edge of possibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section id="heritage">
+    <div class="wrap grid grid-2">
+      <div class="card">
+        <h2 class="h2">268 Years of Excellence</h2>
+        <p class="muted">
+          Founded in 1755 in Geneva, Valmont Suisse has advanced horology for almost three centuries.
+          Every piece is a statement of precision and restraint—the way a Swiss bank keeps score.
+        </p>
+        <button class="btn" onclick="alert('Timeline & archives would appear here.')">DISCOVER OUR STORY</button>
+      </div>
+      <div class="card glass border-gold" style="display:grid;place-items:center">
+        <div style="text-align:center">
+          <div style="font-family:'Playfair Display',serif;font-size:56px;color:var(--gold)">1755</div>
+          <div style="color:var(--platinum);letter-spacing:.18em">EST. GENEVA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="glass border-gold">
+    <div class="wrap">
+      <div style="text-align:center;margin-bottom:20px">
+        <div class="brand" style="font-size:20px">VALMONT SUISSE</div>
+        <div class="divider" style="margin-top:12px"></div>
+      </div>
+      <div class="ftgrid">
+        <div class="ft">
+          <h4>COLLECTIONS</h4>
+          <a href="#collections">Heritage</a><br/>
+          <a href="#collections">Contemporary</a><br/>
+          <a href="#collections">Haute Complication</a>
+        </div>
+        <div class="ft">
+          <h4>SERVICES</h4>
+          <div>Boutique Locator</div>
+          <div>After-Sales Service</div>
+          <div>Warranty</div>
+        </div>
+        <div class="ft">
+          <h4>COMPANY</h4>
+          <div>About Us</div>
+          <div>Careers</div>
+          <div>Press</div>
+        </div>
+        <div class="ft">
+          <h4>CONTACT</h4>
+          <div>Geneva, Switzerland</div>
+          <div>+41 22 123 4567</div>
+          <div>contact@valmont-suisse.ch</div>
+        </div>
+      </div>
+      <div class="copyright">© 2025 Valmont Suisse. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    function selectCollection(name){
+      alert('Exploring '+name+'. In production this would route to the collection page.');
+    }
+    // Smooth internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id=a.getAttribute('href').slice(1);
+        const el=document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
